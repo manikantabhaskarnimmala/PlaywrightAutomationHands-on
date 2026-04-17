@@ -1,0 +1,13 @@
+[
+    {
+        "uname": "testing.playwright@gamil.com", "pass": "Testing#", "validity":"valid"
+    },
+
+    {
+        "uname": "testing.playwright@gamil2.com", "pass": "Testing#", "validity":"invalid"
+    },
+
+    {
+        "uname": "testing.playwright@gamil3.com", "pass": "Testing#", "validity":"invalid"
+    }
+]

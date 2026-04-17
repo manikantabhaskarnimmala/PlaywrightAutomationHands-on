@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","15921","User Logs in and adds a product to cart","chromium","2026-04-15","passed","2026-04-15","","PomTests\PomTest.spec.ts","",""
